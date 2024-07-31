@@ -1,1 +1,1 @@
-Welcome to the Matthias wiki!
+Welcome to the Matthias wiki! You will be able to find documentation, and other useful information about the Matthias app.
