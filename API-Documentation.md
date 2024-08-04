@@ -1,1 +1,1 @@
-Documentation is available at: https://matthias.gitbook.io/matthias/
+Documentation is available at: https://matthias.gitbook.io/matthiasdocu/
